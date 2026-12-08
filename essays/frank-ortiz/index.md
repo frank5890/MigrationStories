@@ -47,7 +47,7 @@ lead-image-caption: "What the image shows, who is in it, and the source. Example
 
 The Ortiz family migration story demonstrates how Hispanic communities in the American Southwest were established long before the creation of the United States. Beginning with Nicolás Ortiz Niño Ladrón de Cabrera's migration from Mexico City to New Mexico in 1694 as part of Spain's effort to recolonize New Mexico after the Pueblo Revolt, the family's history reflects larger themes in U.S. immigration history, including colonial settlement, land grants, cultural blending between Spanish and Indigenous peoples, and internal migration for economic opportunity. The Ortiz family's experiences show how generations of Hispanic families adapted to major political and social changes while maintaining their cultural identity in New Mexico. 
 
-## Subheader 1: The Journey Historical context and impacts (4-8 words)
+## Subheader 1: Colonial Settlement and Family Migration
 
 This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
 
