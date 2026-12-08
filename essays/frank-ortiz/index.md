@@ -74,7 +74,7 @@ I chose this interview because it provides a unique perspective on migration. It
 Dad grew up in a primarily Hispanic community in Las Vegas, New Mexico where culture, religion, and traditions were prevalent. In 1976, after graduating high school, Dad moved to Albuquerque to go to college at the University of New Mexico. Though Albuquerque wasn’t very far from Las Vegas, Dad said it was a culture shock. He met people with different cultures and different perspectives than him. Like many migrants discussed in class, Dad had to adjust to a new lifestyle and maintain his own culture. Eventually, Dad moved back to New Mexico because it felt like home. This story illustrates how migration doesn’t always have to be permanent and how people still have a close connection to a place they’ve lived, even if it has been for years. It also shows the other side of migration, which is that while people may migrate for employment, family ties, culture, and identity are what draw them back (Lai, Lim, and Yung 2014).
 
 
-## Subheader 3:  Meaningful object, song, food 
+## Subheader 3:  Family Heritage and Cultural Traditions
 
  {% include essay/figure.html
   image="/essays/template/images/placeholder.svg"
@@ -82,9 +82,9 @@ Dad grew up in a primarily Hispanic community in Las Vegas, New Mexico where cul
   caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
 %}
 
- This section describes a particular object, song, recipe, or tradition that is significant for your family migration story. Describe this item using language that evokes touch, smell, sound, sight. Describe any emotions it inspires for your family relating to the migraiton experience -- what was left behind, the journey itself, building a new life, creating new conmmunity? How does this evoke the meaning your family attaches to their migraiton story? If you cite any class materials or seconary sources, be sure to use Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+ One meaningful tradition in my family's migration story is our connection to the villages of northern New Mexico and the cultural traditions that have been transmitted over generations. Family gatherings often include foods like tamales, red chile, green chile, and homemade tortillas. The aromas of roasted chile, the sounds of conversation between English and Spanish, and the telling of stories about our ancestors bring the current generation closer to those who settled in New Mexico centuries ago. These traditions represent persistence even through migration and change. Despite moving from Santa Fe to San Miguel del Valle, Las Vegas, Albuquerque, Virginia, and elsewhere, we still maintain traditions that link us back to where our home is. They reflect how migration is not only moving from one place to another, but passing on traditions from one generation to the next.
 
-## Subheader 4: 4-8 words Identity and Place in Society
+## Subheader 4: Identity, Belonging, and New Mexico
 
 {% include essay/figure.html
   image="/essays/template/images/placeholder.svg"
@@ -92,12 +92,12 @@ Dad grew up in a primarily Hispanic community in Las Vegas, New Mexico where cul
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
 
-This section explores how your family member identifies, their community, and their sense of belonging. Describe the ways they identify-- as American, as multicultural, as multihyphenate, as an immigrant, etc.  Where do they describe as home, community? What meaning do they apply to where they currently live? Discuss how these ways of identifying and belonging relate to their personal experiences and other migraiton stories we have discussed in class.  Be sure to cite the references to the other stories in this section using Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+My own family also identifies itself with New Mexico. The Ortiz family has been in New Mexico for over ten generations. The narrative of my with an understand that although my father worked in Virginia, New Mexico was always home to him. As with most of the stories we’ve read in class, belonging is informed by a combination of family and cultural history, as well as geographic location. In the case of the Ortiz family, their history does not resemble that of a recent immigrant from another country. Rather, the story shows how families who have lived in one area for hundreds of years are still a vital part of the American identity. Like the Ortiz family, I believe our story is about survival, progress, and success, but it’s also about maintaining connections with our past.
 
 
 ## Subheader 5: What this project taught me 
 
-This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
+I learned a lot about my own family's history through this project. I knew that our family was from New Mexico for a long time, but I didn't know how far back that history went or that it dated back to the Spanish colonial era. Hearing the story of the struggles, opportunities, and movement of earlier family members allowed me to understand better the ways in which identity, culture, and place can shape lives. I also gained a better understanding of how migration can happen within a country and can still impact how one feels a part of a community.
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
@@ -109,8 +109,13 @@ This concluding section addresses your experience of doing this project. What di
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Your Name. City, Month Day, Year.
+Ortiz, Ted. Oral history interview. Interviewed by Frank Ortiz. Albuquerque, New Mexico, November 2026.
 
 ### Secondary sources
 
-List the articles, books, and class readings you cited, in Chicago style.
+Acuña, Rodolfo. 2015. Occupied America: A History of Chicanos. 9th ed. New York: Pearson.
+Gutiérrez, Ramón A. 1991. When Jesus Came, the Corn Mothers Went Away: Marriage, Sexuality, and Power in New Mexico,            1500-1846.Stanford, CA: Stanford University Press.
+Lai, Him Mark, Genny Lim, and Judy Yung, eds. 2014. Island: Poetry and History of Chinese Immigrants on Angel Island,           1910-1940. 2nd ed. Seattle: University of Washington Press.
+University of New Mexico. n.d. HIST/AMST 257: Migration Course Readings. University of New Mexico.
+Weber, David J. 1992. The Spanish Frontier in North America. New Haven, CT: Yale University Press.
+
