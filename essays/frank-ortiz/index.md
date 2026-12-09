@@ -87,9 +87,9 @@ Dad grew up in a primarily Hispanic community in Las Vegas, New Mexico where cul
 ## Subheader 4: Identity, Belonging, and New Mexico
 
 {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
-  alt="Placeholder for an archival photograph"
-  caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
+  image="/essays/template/images/City_of_abq.jpeg"
+  alt="City of abq pic"
+  caption="Sample placeholder. City Of Albuquerque, City Where Ted Attended University, Frank Ortiz Photo Collection."
 %}
 
 My own family also identifies itself with New Mexico. The Ortiz family has been in New Mexico for over ten generations. The narrative of my with an understand that although my father worked in Virginia, New Mexico was always home to him. As with most of the stories we’ve read in class, belonging is informed by a combination of family and cultural history, as well as geographic location. In the case of the Ortiz family, their history does not resemble that of a recent immigrant from another country. Rather, the story shows how families who have lived in one area for hundreds of years are still a vital part of the American identity. Like the Ortiz family, I believe our story is about survival, progress, and success, but it’s also about maintaining connections with our past.
