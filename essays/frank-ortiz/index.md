@@ -114,7 +114,11 @@ Ortiz, Ted. Oral history interview. Interviewed by Frank Ortiz. Albuquerque, New
 ### Secondary sources
 
 Acuña, Rodolfo. 2015. Occupied America: A History of Chicanos. 9th ed. New York: Pearson.
+
 Gutiérrez, Ramón A. 1991. When Jesus Came, the Corn Mothers Went Away: Marriage, Sexuality, and Power in New Mexico, 1500-1846. Stanford, CA: Stanford University Press.
+
 Lai, Him Mark, Genny Lim, and Judy Yung, eds. 2014. Island: Poetry and History of Chinese Immigrants on Angel Island, 1910-1940. 2nd ed. Seattle: University of Washington Press.
+
 University of New Mexico. n.d. HIST/AMST 257: Migration Course Readings. University of New Mexico.
+
 Weber, David J. 1992. The Spanish Frontier in North America. New Haven, CT: Yale University Press.
