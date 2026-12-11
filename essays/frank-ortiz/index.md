@@ -77,7 +77,7 @@ Dad grew up in a primarily Hispanic community in Las Vegas, New Mexico where cul
 ## Subheader 3:  Family Heritage and Cultural Traditions
 
  {% include essay/figure.html
-  image="/essays/template/images/UNM_wolf.jpeg"
+  image="/essays/template/images/UNM_wolf.jpg"
   alt="UNM Wolf statue located at UNM, Collage Ted attended"
   caption="UNM Wolf statue located at UNM, Collage Ted attended. Ortiz Familiy archives."
 %}
