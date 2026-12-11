@@ -77,7 +77,7 @@ Dad grew up in a primarily Hispanic community in Las Vegas, New Mexico where cul
 ## Subheader 3:  Family Heritage and Cultural Traditions
 
  {% include essay/figure.html
-  image="/essays/template/images/UNM_wolf.jpg"
+  image="/essays/template/images/UNM_wold.jpg"
   alt="UNM Wolf statue located at UNM, Collage Ted attended"
   caption="UNM Wolf statue located at UNM, Collage Ted attended. Ortiz Familiy archives."
 %}
@@ -87,7 +87,7 @@ Dad grew up in a primarily Hispanic community in Las Vegas, New Mexico where cul
 ## Subheader 4: Identity, Belonging, and New Mexico
 
 {% include essay/figure.html
-  image="/essays/template/images/City_of_abq.jpeg"
+  image="/essays/template/images/ABQ_City.jpg"
   alt="City of abq pic"
   caption="City Of Albuquerque, City Where Ted Attended University, Frank Ortiz Photo Collection."
 %}
