@@ -17,7 +17,7 @@ course: "US Immigration History, Fall 2026"
 kicker: "Place to Place"
 
 # One sentence that appears on the home page card and under the title
-summary: "One sentence that tells readers what your family's migration story is about."
+summary: "My family’s migration story traces the Ortiz family’s journey from Mexico City to New Mexico in 1694, their settlement and growth across Santa Fe and San Miguel del Valle, and how later generations eventually built their lives throughout New Mexico while maintaining deep ties to their Hispanic and Pueblo heritage."
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
@@ -66,7 +66,7 @@ My family’s story began in 1694 when Nicolás Ortiz Niño Ladrón de Cabrera c
 
 {% include essay/audio.html
   file="audio/sample-clip.wav"
-  caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
+  caption="Ted Ortiz,   Interview by Frank Ortiz, Albuquerque, Month Day, 2026."
 %}
 
 I chose this interview because it provides a unique perspective on migration. It’s about domestic migration—within the United States. My dad didn’t cross a national border, but the fact that he left Las Vegas, New Mexico for Albuquerque, and then later took a job with NASA in Virginia, changed his idea of his identity, his culture, his home, and his sense of belonging while bringing him face to face with discrimination, isolation, and the usual challenges of migration. 
@@ -77,9 +77,9 @@ Dad grew up in a primarily Hispanic community in Las Vegas, New Mexico where cul
 ## Subheader 3:  Family Heritage and Cultural Traditions
 
  {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
-  alt="Placeholder for a photograph of an important object or place"
-  caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
+  image="/essays/template/images/UNM_wolf.jpeg"
+  alt="UNM Wolf statue located at UNM, Collage Ted attended"
+  caption="UNM Wolf statue located at UNM, Collage Ted attended. Ortiz Familiy archives."
 %}
 
  One meaningful tradition in my family's migration story is our connection to the villages of northern New Mexico and the cultural traditions that have been transmitted over generations. Family gatherings often include foods like tamales, red chile, green chile, and homemade tortillas. The aromas of roasted chile, the sounds of conversation between English and Spanish, and the telling of stories about our ancestors bring the current generation closer to those who settled in New Mexico centuries ago. These traditions represent persistence even through migration and change. Despite moving from Santa Fe to San Miguel del Valle, Las Vegas, Albuquerque, Virginia, and elsewhere, we still maintain traditions that link us back to where our home is. They reflect how migration is not only moving from one place to another, but passing on traditions from one generation to the next.
