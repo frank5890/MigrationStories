@@ -87,7 +87,7 @@ Dad grew up in a primarily Hispanic community in Las Vegas, New Mexico where cul
 ## Subheader 4: Identity, Belonging, and New Mexico
 
 {% include essay/figure.html
-  image="/essays/template/images/ABQ_City.jpg"
+  image="images/ABQ_City.jpg"
   alt="City of abq pic"
   caption="City Of Albuquerque, City Where Ted Attended University, Frank Ortiz Photo Collection."
 %}
