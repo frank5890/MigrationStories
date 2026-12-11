@@ -65,7 +65,7 @@ My family’s story began in 1694 when Nicolás Ortiz Niño Ladrón de Cabrera c
 {% endcomment %}
 
 {% include essay/audio.html
-  file="audio/sample-clip.wav"
+  file="audio/audio_ted_inter.mp3"
   caption="Ted Ortiz,   Interview by Frank Ortiz, Albuquerque, Month Day, 2026."
 %}
 
